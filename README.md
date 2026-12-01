@@ -216,15 +216,30 @@ Al acceder a él se podrán crear diferentes tareas y marcar si han sido iniciad
 
 ![Captura desde 2026-11-30 10-08-17.png](CAPTURAS%20SXE-ODOO-TAREA11/Captura%20desde%202026-11-30%2010-08-17.png)
 
+### 8. Copia final: nombre del fichero entregado y fecha en que se hizo.
+
+NOMBRE DEL FICHERO CON LA BASE DE DATOS: base de datos SXE - Adrián Sande Domínguez - 01.12.2026 (se puede ver en el aula virtual)
+
+NOMBRE DEL REPOSITORIO: TAREA11-SXE
+
+### Incidencias: tabla con fecha, síntoma, causa y solución de cada problema encontrado
+
+|            |                                                                                       |                                                                                             |                                                                                          |
+|------------|---------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
+| Fecha	     | Síntoma                                                                               | 	Causa                                                                                      | 	Solución                                                                                |
+| 28/11/2026 | 	Odoo no reconoció automáticamente las columnas al subir los ficheros de importación. | 	Las cabeceras estaban escritas en español.                                                 | 	Se renombraron todas al nombre técnico en inglés                                        |
+| 28/11/2026 | 	Error al intentar asignar los impuestos en el fichero de importación de productos.   | 	Odoo no reconoció los impuestos por su nombre                                              | 	Se  exportó la tabla de impuestos para consultar sus id y así si se pudieran reconocer. |
+|  1/12/2026 |	Diferencia entre el número de filas de la hoja original y la exportada. | 	Al elegir la localización fiscal española Odoo creó automáticamente 3 artículos de ejemplo | 	Se comprobó que los datos eran correctos y se documentó el motivo                       |
+
 **DECLARACIÓN DE USO DE IA**
 
 Durante toda esta práctica me he ido apoyando constantemente en ella, ya que sinceramente me ha costado mucho completarla y poder hacer todos los pasos correctamente. He utilizado el asistente "Gemini".
 
 1 -> Correcciones ortográficas y de expresión.
 
-2 -> Resolución de errores en los ficheros de importación. Me salían errores en ciertas columnas, que a pesar de escribir como me pedía Odoo seguían saliendo o se convertían en otro, por tanto le consulté a la IA en varios casos lo siguiente (PROMPT): "Tengo este error ... al intentar importar un fichero Calc en Odoo, lo he modificado y me sigue saliendo/me sale este otro, ¿qué significa y de qué formas puedo solucionarlo sin cambiar la lógica de la tabla?"
+2 -> Resolución de errores en los ficheros de importación. Me salían errores en ciertas columnas, que a pesar de escribir como me pedía Odoo seguían saliendo o se convertían en otro, por tanto le consulté a la IA en varios casos lo siguiente (PROMPT): "Tengo este error ... al intentar importar un fichero Calc en Odoo, lo he modificado y me sigue saliendo/me sale este otro, ¿qué significa y de qué formas puedo solucionarlo sin cambiar la lógica de la tabla?". Fuí adptando la salida en la medida de si lo que decía servía y se podría aplicar al fichero o no.
 
-3 -> Explicación de las discordancias entre la hoja dada y la exportada en Odoo. Le consulté a la IA por qué ocurrían estas diferencias (PROMPT): "En mi hoja de cálculo modelo tengo estos campos ..., tras hacer las modificaciones he exportado de nuevo el resultado y no son iguales, ¿a qué causas se puede deber?"
+3 -> Explicación de las discordancias entre la hoja dada y la exportada en Odoo. Le consulté a la IA por qué ocurrían estas diferencias (PROMPT): "En mi hoja de cálculo modelo tengo estos campos ..., tras hacer las modificaciones he exportado de nuevo el resultado y no son iguales, ¿a qué causas se puede deber?" -> No cambié nada de la salida, fue simplemente una obtención de información.
 
 **IMPORTANTE**
 

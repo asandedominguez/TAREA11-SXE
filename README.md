@@ -70,17 +70,32 @@ Realice el orden según se indica en laa instrucciones, y con todos lo campos qu
 Orden:
 
 1. Etiquetas de contacto.
+
+![2](/CAPTURAS%20SXE-ODOO-TAREA11/E.png)
+
 2. Empresas y autónomos (clientes y proveedores).
+
+![3](/CAPTURAS%20SXE-ODOO-TAREA11/h.png)
+
 3. Personas de contacto.
+
+Utiliza el mismo modelo que el punto anterior
+
 4. Categorías de producto, con sus cuentas contables.
+
+![3](CAPTURAS%20SXE-ODOO-TAREA11/c.png)
+
 5. Productos, con sus impuestos y proveedores.
 
+![3](CAPTURAS%20SXE-ODOO-TAREA11/J.png)
 
 **ACLARACIONES:**
 
 1 -> Los nombres de los campos aparecen en ingles para que Odoo pueda detectarlos automaticamente
 
 2 -> Algunos ficheros tienen un estilo de letra o color diferente debido al diseño que trae Odoo de forma predeterminada. También al guiarme por la IA y ejemplos de otros compañeros algunos estilos son diferentes entre si (esto lo explicaré en profundidad en el punto de declración de IA).
+
+3 -> En la demostración del orden de carga aparecen errores, estos indican que no pueden haber productos duplicados. Aparece porque hice la importación previa a la captura, por tanto volví a introducirlo para demostrar que se hizo correctamente, y el error inidca que así fue.
 
 **Listas ya cargadas:**
 
@@ -92,20 +107,70 @@ Orden:
 
 ![11](/CAPTURAS%20SXE-ODOO-TAREA11/Categoría%20de%20producto.png)
 
-![12](CAPTURAS%20SXE-ODOO-TAREA11/Productos.png)
+![12](CAPTURAS%20SXE-ODOO-TAREA11/Cap.png)
+
+**Categoría con sus cuentas**
+
+![13](/CAPTURAS%20SXE-ODOO-TAREA11/Captura%20desde%202026-11-24%2012-46-11.png)
 
 **Producto con sus impuestos**
 
-![13](/CAPTURAS%20SXE-ODOO-TAREA11/Captura%20desde%202026-11-24%2012-46-11.png)
+![16](/CAPTURAS%20SXE-ODOO-TAREA11/Captura%20desde%202026-11-26%2009-59-51.png)
+
+**Producto con su proveedor**
+
+![14](/CAPTURAS%20SXE-ODOO-TAREA11/Prov.png)
 
 **Errores**
 
 1 -> Al hacer las importaciones sin modificar los nombres de los campos y dejarlos en Español no me detectaba correctamente las columnas, lo corregí simplemente cambiandolos de idioma como indican las instrucciones de la práctica.
 
+2 -> Se necesitaba obtener la lista de ids de los impuestos, por tanto importé su respectiva tabla para obtenerlos y que se puedan establecer en los productos
+
+![0](/CAPTURAS%20SXE-ODOO-TAREA11/Captura%20desde%202026-11-24%2013-00-16.png)
+
+![0](/CAPTURAS%20SXE-ODOO-TAREA11/Captura%20desde%202026-11-24%2013-00-36.png)
+
+![0](/CAPTURAS%20SXE-ODOO-TAREA11/Captura%20desde%202026-11-24%2013-02-57.png)
+
+
 ### EJERCICIO 4. NUMERACIÓN Haz una captura de la lista de facturas de cliente donde se vean los números F2026-0101 a F2026-0106 seguidos.
+
+![15](/CAPTURAS%20SXE-ODOO-TAREA11/n.png)
 
 ### EJERCICIO 5. FACTURAS capturas de la lista de facturas emitidas con los números seguidos, de una factura en PDF, de la factura con recargo de equivalencia, de la intracomunitaria, de la lista de facturas recibidas con sus referencias y de una con retención.
 
+![17](/CAPTURAS%20SXE-ODOO-TAREA11/AB.png)
+
+![18](/CAPTURAS%20SXE-ODOO-TAREA11/Captura%20desde%202026-11-26%2013-54-12.png)
+
+![19](/CAPTURAS%20SXE-ODOO-TAREA11/Captura%20desde%202026-11-26%2013-55-23.png)
+
+![20](/CAPTURAS%20SXE-ODOO-TAREA11/Captura%20desde%202026-11-26%2013-57-01.png)
+
+![21](/CAPTURAS%20SXE-ODOO-TAREA11/Captura%20desde%202026-11-26%2013-58-13.png)
+
 ### EJERCICIO 6. EXPORTACIÓN Y VERIFICACIÓN completa la tabla en el README, guarda las exportaciones en datos/exportacion y haz una exportación para la gestoría solo con los campos necesarios.
 
+|   Modelo  | Filas en la hoja     | Registros en Odoo | Diferencia y causa
+| --- | --- | --- | --- |
+| Clientes | 8 | 8
+| Proveedores | 5 | 5
+| Personas de contacto | 12 | 12
+| Productos | 14 | 17 | Hay 3 mas debido a que al crear la base de datos, a pesar de que no se utilicen los datos de demo siempre creará 3 de ellos de ejemplo que vendrán en la exportación
+| Facturas emitidas | 13 | 6 | hay 7 menos ya que solo se exporta una fila por cabecera de la factura, mientras que en la hoja se pone una linea por cada por cada producto
+| Facturas recibidas | 8 | 5 | 3 meos por la misma razón que el punto anterior
+
 ### EJERCICIO 7. MÓDULO ADICIONAL instálala, configúrala e introduce algún dato real del supuesto (por ejemplo, un proyecto de mantenimiento para un cliente, o los empleados de la tienda). Explica en el README por qué la elegiste frente a las otras
+
+![30](CAPTURAS%20SXE-ODOO-TAREA11/Captura%20desde%202026-11-30%2009-49-26.png)
+
+![31](CAPTURAS%20SXE-ODOO-TAREA11/Captura%20desde%202026-11-30%2009-53-14.png)
+
+![32](CAPTURAS%20SXE-ODOO-TAREA11/Captura%20desde%202026-11-30%2010-05-36.png))
+
+![Captura desde 2026-11-30 10-06-47.png](CAPTURAS%20SXE-ODOO-TAREA11/Captura%20desde%202026-11-30%2010-06-47.png)
+
+![Captura desde 2026-11-30 10-07-14.png](CAPTURAS%20SXE-ODOO-TAREA11/Captura%20desde%202026-11-30%2010-07-14.png)
+
+![Captura desde 2026-11-30 10-08-17.png](CAPTURAS%20SXE-ODOO-TAREA11/Captura%20desde%202026-11-30%2010-08-17.png)

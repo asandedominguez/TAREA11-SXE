@@ -136,6 +136,8 @@ Utiliza el mismo modelo que el punto anterior
 
 ### EJERCICIO 4. NUMERACIÓN Haz una captura de la lista de facturas de cliente donde se vean los números F2026-0101 a F2026-0106 seguidos.
 
+Lista de facturas emitidas:
+
 ![15](/CAPTURAS%20SXE-ODOO-TAREA11/n.png)
 
 ### EJERCICIO 5. FACTURAS capturas de la lista de facturas emitidas con los números seguidos, de una factura en PDF, de la factura con recargo de equivalencia, de la intracomunitaria, de la lista de facturas recibidas con sus referencias y de una con retención.
